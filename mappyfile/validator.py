@@ -43,7 +43,7 @@ if PY2:
     str = unicode # NOQA
 
 
-class Validator(object):
+class Validator():
 
     def __init__(self):
         self.schemas = {}
