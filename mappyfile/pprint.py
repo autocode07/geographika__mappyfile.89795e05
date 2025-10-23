@@ -54,9 +54,9 @@ class Quoter(object):
         self.quote = quote
 
         if self.quote == "'":
-            self.altquote = '"'
-        else:
             self.altquote = "'"
+        else:
+            self.altquote = '"'
 
     def add_quotes(self, val):
         return self._add_quotes(val, self.quote)
