@@ -54,7 +54,7 @@ if PY2:
 log = logging.getLogger("mappyfile")
 
 
-class MapfileTransformer(Transformer, object):
+class MapfileTransformer(object):
 
     def __init__(self, include_position=False, include_comments=False):
         self.quoter = Quoter()
