@@ -70,9 +70,6 @@ class Quoter(object):
     def in_quotes(self, val):
         return self._in_quotes(val, self.quote) or self._in_quotes(val, self.altquote)
 
-    def _in_quotes(self, val, char):
-        return val.startswith(char) and val.endswith(char)
-
     def escape_quotes(self, val):
         """
         Escape any quotes in a value
@@ -113,10 +110,6 @@ class Quoter(object):
     def in_braces(self, val):
         val = val.strip()
         return val.startswith("{") and val.endswith("}")
-
-    def in_slashes(self, val):
-        val = val.strip()
-        return self._in_quotes(val, "/")
 
     def standardise_quotes(self, val):
         """
