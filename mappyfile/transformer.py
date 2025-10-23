@@ -714,16 +714,8 @@ class MapfileToDict(object):
         self.kwargs = kwargs
 
     def transform(self, tree):
-        tree = Canonize().transform(tree)
-
-        self.mapfile_transformer = self.transformerClass(include_position=self.include_position,
-                                                         include_comments=self.include_comments, **self.kwargs)
-
-        if self.include_comments:
-            comments_transformer = CommentsTransformer(self.mapfile_transformer)
-            tree = comments_transformer.transform(tree)
-
-        return self.mapfile_transformer.transform(tree)
+        """TODO: Implement this function"""
+        pass
 
 
 class Canonize(Transformer_InPlace):
